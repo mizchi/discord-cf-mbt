@@ -20,5 +20,7 @@ jobs:
         run: moon update
       - name: Moon check
         run: moon check --deny-warn --target js
+      - name: Moon build
+        run: moon build --target js --release
       - name: Moon test
         run: moon test --target js
